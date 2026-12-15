@@ -16,6 +16,14 @@ Inferring physical properties of early-universe galaxies relies heavily on assum
 - Strong posterior degeneracies persist between stellar mass, dust reddening ($A_V$), and mass-weighted stellar age in $z > 6$ galaxies lacking rest-frame near-infrared constraints beyond $4.4\,\mu$m.
 
 ## Figures
-1. `figures/sed_fits_grid.png` — Observed HST+JWST photometry overlaid with posterior median SEDs and $1\sigma$ credible intervals.
-2. `figures/corner_degeneracy_z6.png` — Joint posterior distributions illustrating the $M_*$–$A_V$–age degeneracy at $z_{\rm spec} = 6.72$.
-3. `figures/sfh_stellar_mass_comparison.png` — Systematic stellar mass and $A_V$ offsets between Delayed-$\tau$ and Constant SFH models.
+
+1. **SED Fits Grid:** Observed HST+JWST photometry overlaid with posterior median SEDs and $1\sigma$ credible intervals.
+   ![SED Fits Grid](figures/sed_fits_grid.png)
+
+2. **Corner Plot ($z_{\rm spec} = 6.72$):** Joint posterior distributions illustrating the $M_*$–$A_V$–age degeneracy.
+   ![Corner Plot for z > 6 Galaxy](figures/corner_degeneracy_z6.png)
+
+3. **SFH Model Comparison:** Systematic stellar mass and $A_V$ offsets between Delayed-$\tau$ and Constant SFH models.
+   ![SFH Stellar Mass Comparison](figures/sfh_stellar_mass_comparison.png)
+
+
