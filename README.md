@@ -12,8 +12,8 @@ Inferring physical properties of early-universe galaxies relies heavily on assum
 - **Nebular Emission:** Cloudy photoionization grid fixed at ionization parameter log U = -2.5 to model rest-frame optical `[OIII]+Hbeta` emission-line boosts.
 
 ## Key Findings
-- Across the sample, switching from a Delayed-tau to a Constant SFH shifts inferred stellar masses by a median offset of **Delta log(M* / M_sun) = +0.01 dex** and dust attenuation by **Delta A_V = -0.01 mag**.
-- Strong posterior degeneracies persist between stellar mass, dust reddening (A_V), and mass-weighted stellar age in z > 6 galaxies lacking rest-frame near-infrared constraints beyond 4.4 microns.
+- Across the sample, switching from a Delayed-$\tau$ to a Constant SFH shifts inferred stellar masses by a median offset of $\Delta \log(M / M_\odot) = +0.01\text{ dex}$ and dust attenuation by $\Delta A_V = -0.01\text{ mag}$ (verify against your notebook's computed median $\Delta A_V$ value).
+- Strong posterior degeneracies persist between stellar mass, dust reddening ($A_V$), and mass-weighted stellar age in $z > 6$ galaxies lacking rest-frame near-infrared constraints beyond $4.4\,\mu\text{m}$.
 
 ## Figures
 
