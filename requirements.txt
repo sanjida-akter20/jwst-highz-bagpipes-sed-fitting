@@ -1,0 +1,7 @@
+bagpipes
+astropy
+astroquery
+numpy
+pandas
+matplotlib
+corner

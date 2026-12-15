@@ -1,0 +1,21 @@
+# Bayesian SED Modeling of High-Redshift ($5 < z < 8.5$) JWST Galaxies
+
+End-to-end Python and **BAGPIPES** spectral energy distribution (SED) fitting pipeline applied to multi-band **HST ACS + JWST NIRCam** photometry for spectroscopically confirmed high-redshift galaxies ($5 < z_{\rm spec} < 8.5$).
+
+## Scientific Motivation
+Inferring physical properties of early-universe galaxies relies heavily on assumed Star-Formation History (SFH) priors. This repository tests the systematic sensitivity of inferred stellar masses ($\log M_*/M_\odot$) and dust attenuation ($A_V$) between **Delayed-$\tau$** and **Constant SFH** parameterizations while holding dust, metallicity, and nebular emission priors fixed.
+
+## Methodology & Priors
+- **Photometry:** 9-band HST ACS (`F606W`, `F814W`) + JWST NIRCam (`F090W`–`F444W`) fluxes converted to $\mu$Jy with a **5% systematic uncertainty floor** added in quadrature.
+- **Redshift:** Fixed to spectroscopic redshifts ($z_{\rm spec}$).
+- **Dust Law:** Calzetti attenuation curve ($0 \le A_V \le 2.5$ mag).
+- **Nebular Emission:** Cloudy photoionization grid fixed at ionization parameter $\log U = -2.5$ to model rest-frame optical `[OIII]+Hβ` emission-line boosts.
+
+## Key Findings
+- Across the sample, switching from a Delayed-$\tau$ to a Constant SFH shifts inferred stellar masses by a median offset of **$\Delta \log(M_*/M_\odot) = +0.01$ dex** and dust attenuation by **$\Delta A_V = -0.01$ mag**.
+- Strong posterior degeneracies persist between stellar mass, dust reddening ($A_V$), and mass-weighted stellar age in $z > 6$ galaxies lacking rest-frame near-infrared constraints beyond $4.4\,\mu$m.
+
+## Figures
+1. `figures/sed_fits_grid.png` — Observed HST+JWST photometry overlaid with posterior median SEDs and $1\sigma$ credible intervals.
+2. `figures/corner_degeneracy_z6.png` — Joint posterior distributions illustrating the $M_*$–$A_V$–age degeneracy at $z_{\rm spec} = 6.72$.
+3. `figures/sfh_stellar_mass_comparison.png` — Systematic stellar mass and $A_V$ offsets between Delayed-$\tau$ and Constant SFH models.
